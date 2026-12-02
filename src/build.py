@@ -2531,6 +2531,7 @@ PAGE_TITLES = {
     "newsletter/thes-happenings.html": "THES Official Newsletter (THES Happenings)",
     "newsletter/pta-newsletter.html": "PTA Newsletter",
     "get-involved/committees.html": "Committees",
+    "get-involved/teachers-staff.html": "For Teachers & Staff",
     "before-after-school-programs.html": "Before & After School Programs",
     "shop.html": "Shop",
     "fundraising.html": "Ways to Give",
@@ -2585,6 +2586,11 @@ PAGE_DESCRIPTIONS = {
     "get-involved/committees.html": (
         "Browse Thunder Hill Elementary PTA committees and find the one that "
         "matches your interests and availability."
+    ),
+    "get-involved/teachers-staff.html": (
+        "Information for Thunder Hill Elementary teachers and staff, including "
+        "how PTA members get reimbursed for purchases: receipts and the cover "
+        "sheet go to the PTA mailbox in the staff room."
     ),
     "before-after-school-programs.html": (
         "Before and after school enrichment programs available at Thunder Hill "

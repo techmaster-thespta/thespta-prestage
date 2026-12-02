@@ -43,6 +43,12 @@
     "business": "$30"
   },
   "membership_portal_href": "https://1thes.givebacks.com/shop?search=Membership",
+  "staff_reimbursement": {
+    "form_href": "https://docs.google.com/document/d/14cEqzDCl_n5tjzGQgvz8isUD4wmlD4PlF-70gnSS4c0/edit?usp=sharing",
+    "recipient": "Rachel Swan",
+    "dropoff": "THES PTA mailbox in the Staff Mailbox Room",
+    "contact_name": "Natalie Miskimins, THES PTA President"
+  },
   "donate_href": "https://1thes.givebacks.com/shop?search=Donation",
   "shop_href": "https://1thes.givebacks.com/shop",
   "spirit_wear_shop_href": "https://chesapeakedistribution.com/collections/thunder-hill-elementary-school",
@@ -57,6 +63,7 @@
     "thes_happenings": "newsletter/thes-happenings",
     "pta_newsletter": "newsletter/pta-newsletter",
     "committees": "get-involved/committees",
+    "teachers_staff": "get-involved/teachers-staff",
     "afterschool_programs": "before-after-school-programs",
     "shop": "shop",
     "fundraising": "fundraising",
@@ -77,7 +84,8 @@
       { "label": "Our Sponsors", "page_url": "sponsors" }
     ] },
     { "label": "Get Involved", "page_url": "get_involved", "children": [
-      { "label": "Committees", "page_url": "committees" }
+      { "label": "Committees", "page_url": "committees" },
+      { "label": "For Teachers & Staff", "page_url": "teachers_staff" }
     ] },
     { "label": "Events", "page_url": "events" },
     { "label": "PTA Meetings", "page_url": "pta_meetings" },

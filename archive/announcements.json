@@ -132,5 +132,12 @@
     "href": "https://icodeschool.com/columbia-md/camps/",
     "expires": "2026-11-27",
     "archived_on": "2026-11-28"
+  },
+  {
+    "text": "Giving Tuesday, Dec 1: give a little, make a big difference",
+    "page_url": "event_giving_tuesday",
+    "expires": "2026-12-01",
+    "weight": 4,
+    "archived_on": "2026-12-02"
   }
 ]

@@ -11,16 +11,10 @@
     "enrollment_code": null,
     "dates": [
       {
-        "date": "Nov 18",
-        "venue": "Chipotle \u2014 Old Dobbin Lane",
-        "time": "5:00 PM \u2013 9:00 PM",
-        "note": null
-      },
-      {
         "date": "Dec 17",
         "venue": "BurgerFi \u2014 Old Dobbin Lane",
-        "time": "11:00 AM \u2013 10:00 PM",
-        "note": null
+        "time": "11:00 AM \u2013 9:00 PM",
+        "note": "20% of qualifying sales goes back to the THES PTA. Dine-in, carry-out, and catering all count \u2014 mention Thunder Hill Elementary School PTA when you order."
       }
     ],
     "contact": null,

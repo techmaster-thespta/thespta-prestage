@@ -1,27 +1,11 @@
 [
   {
-    "day": "01",
-    "month": "Dec",
-    "date": "2026-12-01",
-    "title": "GIVING TUESDAY \u2013 GIVE A LITTLE. MAKE A BIG DIFFERENCE!",
-    "when": "All Day",
-    "featured": true,
-    "attachments": [
-      {
-        "title": "2026-Giving-Tuesday8.PNG",
-        "href": "https://drive.google.com/file/d/188URGfhZQoPd9fy1Uhsvulm_Dl7g_H72"
-      }
-    ],
-    "description": "\ud83d\udc99\ud83d\udc9b GIVING TUESDAY \u2013 GIVE A LITTLE. MAKE A BIG DIFFERENCE! \ud83d\udc9b\ud83d\udc99 What does THES PTA do? We help create the experiences and memories that make elementary school special! From the excitement of Fall Fest\u2026",
-    "description_full": "\ud83d\udc99\ud83d\udc9b GIVING TUESDAY \u2013 GIVE A LITTLE. MAKE A BIG DIFFERENCE! \ud83d\udc9b\ud83d\udc99 What does THES PTA do? We help create the experiences and memories that make elementary school special! From the excitement of Fall Fest and Trunk or Treat to the smiles at our Ice Cream Social, the magic of Winter Wonderland, and the celebration of cultures at International Night, THES PTA works throughout the year to bring meaningful experiences to our students and families. Through the support of our school community, we help provide opportunities for children to: \ud83c\udf83 Celebrate together at Fall Fest & Trunk or Treat \ud83c\udf66 Enjoy our Welcome Back Ice Cream Social \ud83c\uddfa\ud83c\uddf8 Recognize and honor our veterans \u2744\ufe0f Experience the magic of Winter Wonderland \ud83c\udf0e Explore cultures and traditions at International Night \ud83d\udd2c Discover, create, and learn at STEM Night \ud83d\udcbc Explore future possibilities at Career Day \ud83c\udfc3 Build memories and friendships at Field Day \ud83c\udf31 Celebrate our planet on Earth Day \ud83c\udf38 Enjoy community fun at Spring Fling \ud83c\udf89 Celebrate the end of another wonderful school year We also support our incredible teachers and staff through appreciation activities and provide opportunities that enrich the school experience for everyone. These are more than just events. They are opportunities for children to make friends, discover new interests, celebrate their school community, create lasting memories, and feel connected to something special. This Giving Tuesday, Tuesday, December 1, please consider making a donation to the Thunder Hill Elementary School PTA. Every contribution, big or small, helps us continue creating these wonderful experiences for our students, teachers, staff, and families. \ud83d\udc99 Your donation helps create the memories our children will carry with them long after elementary school! Give a Little. Make a BIG Difference! DONATE TODAY: https://1thes.givebacks.com/shop Thank you for supporting THES PTA and our Thunder Hill community!"
-  },
-  {
     "day": "11",
     "month": "Dec",
     "date": "2026-12-11",
     "title": "Parents\u2019 Night Out \u2013 iCode & THES PTA Fundraiser",
     "when": "5:30 \u2013 8:00 PM \u00b7 iCode Columbia, MD, 9200 Old Annapolis Rd Ste B, Columbia, MD 21045, USA",
-    "featured": false,
+    "featured": true,
     "attachments": [
       {
         "title": "202612-Parents-Night-out.jpeg",
@@ -40,10 +24,12 @@
     "featured": false,
     "attachments": [
       {
-        "title": "202612-r.JPGno-burguerfi",
-        "href": "https://drive.google.com/file/d/1iB4HXlV7rfYYQHfheA6WtImWBig7i2hf"
+        "title": "202612.PNGrnoburgyerfi",
+        "href": "https://drive.google.com/file/d/1Vs8MMUGg3gSt3XFaG0f_ZXHgbfOakXOQ"
       }
-    ]
+    ],
+    "description": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at BurgerFi Columbia! Enjoy delicious burgers, fries, shakes, and more while supporting our school community. BurgerFi will\u2026",
+    "description_full": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at BurgerFi Columbia! Enjoy delicious burgers, fries, shakes, and more while supporting our school community. BurgerFi will donate 20% of qualifying sales directly back to the THES PTA to help fund student programs, school events, and staff appreciation initiatives. \ud83d\udcc5 Thursday, December 17, 2026 \u23f0 11:00 AM \u2013 9:00 PM \ud83d\udccd BurgerFi Columbia Dine-in, carry-out, and catering orders are all included in the fundraiser. IMPORTANT: Be sure to mention Thunder Hill Elementary School PTA when placing your order! Invite your friends, family, and neighbors to participate. Every order makes a difference! Thank you for supporting our Thunder Hill community!"
   },
   {
     "day": "21",
@@ -112,5 +98,19 @@
     "when": "7:00 \u2013 8:00 PM \u00b7 Online",
     "featured": false,
     "description": "Join us throughout the school year! PTA meetings are a great way to stay informed, meet other families, and help make a difference in our Thunder Hill community. Everyone is welcome."
+  },
+  {
+    "day": "19",
+    "month": "Feb",
+    "date": "2027-02-19",
+    "title": "Winter Wonderland",
+    "when": "6:00 \u2013 7:30 PM",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "20270219-winter-wonderland.png",
+        "href": "https://drive.google.com/open?id=15xoZ-4PifZenU-K2Tb-Bij-217ZKxjWK"
+      }
+    ]
   }
 ]

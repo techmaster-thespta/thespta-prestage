@@ -33,6 +33,16 @@
         ]
       },
       {
+        "heading": "For Businesses & Companies",
+        "items": [
+          "Partner with the THES PTA this Giving Tuesday to support our students, teachers, and school community",
+          "A contribution of $50, $100, $250, $500, or any amount that works for your business directly benefits the children at Thunder Hill Elementary",
+          "THES PTA is a 501(c)(3) nonprofit organization, EIN 23-7111265"
+        ],
+        "button_label": "Donate Today",
+        "button_href": "https://1thes.givebacks.com/shop"
+      },
+      {
         "heading": "Give on Tuesday, December 1",
         "items": [
           "Giving is online and open all day; donate from anywhere",
@@ -49,8 +59,8 @@
     "contact_name": "Natalie Miskimins",
     "contact_email": "president.thespta@gmail.com",
     "online_href": "https://1thes.givebacks.com/shop",
-    "flyer_filename": "events/giving-tuesday-2026.png",
-    "flyer_alt": "Giving Tuesday flyer: Give a Little. Make a BIG Difference! Tuesday, Dec. 1, 2026. Support Thunder Hill Elementary School PTA! This Giving Tuesday, please consider making a donation to the Thunder Hill Elementary School PTA (THES PTA) to support the students, teachers, and staff at THES. THES PTA is a nonprofit organization that raises funds to provide meaningful experiences, enrichment opportunities, celebrations, and activities that bring our school community together throughout the year: Fall Fest & Trunk or Treat, Ice Cream Social, Veterans Day, Winter Wonderland, International Night, STEM Night, Teacher & Staff Appreciation, Career Day, Field Day, Earth Day, Spring Fling, End-of-Year Activities, and so much more! Every dollar makes a difference! Donate today: 1thes.givebacks.com/shop (QR code)."
+    "flyer_filename": "events/giving-tuesday-2026-businesses.png",
+    "flyer_alt": "THES PTA Giving Tuesday: a special invitation for businesses and companies. This Giving Tuesday, partner with the Thunder Hill Elementary School PTA (THES PTA) to support our students, teachers, and school community: enriching student programs, memorable school events, teacher support, and a stronger school community. Your company can make a meaningful difference! A Giving Tuesday contribution, whether $50, $100, $250, $500, or any amount that works for your business, helps us provide opportunities, resources, and experiences that directly benefit the children at Thunder Hill Elementary. Make a donation: www.thespta.org. THES PTA is a 501(c)(3) nonprofit organization, EIN 23-7111265. Thank you for supporting Thunder Hill Elementary School!"
   },
   {
     "slug": "parents-night-out",

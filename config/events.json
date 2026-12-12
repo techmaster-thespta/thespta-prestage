@@ -1,27 +1,11 @@
 [
   {
-    "day": "11",
-    "month": "Dec",
-    "date": "2026-12-11",
-    "title": "Parents\u2019 Night Out \u2013 iCode & THES PTA Fundraiser",
-    "when": "5:30 \u2013 8:00 PM \u00b7 iCode Columbia, MD, 9200 Old Annapolis Rd Ste B, Columbia, MD 21045, USA",
-    "featured": true,
-    "attachments": [
-      {
-        "title": "202612-Parents-Night-out.jpeg",
-        "href": "https://drive.google.com/file/d/1hmmOLBVGDdpk66cF2T01t93TbvFEgaEE"
-      }
-    ],
-    "description": "Enjoy a date night, finish your holiday shopping, or simply take a well-deserved break while your kids enjoy an exciting evening at iCode Columbia! Exclusively for Thunder Hill Elementary School\u2026",
-    "description_full": "Enjoy a date night, finish your holiday shopping, or simply take a well-deserved break while your kids enjoy an exciting evening at iCode Columbia! Exclusively for Thunder Hill Elementary School families, children can choose between two exciting STEM adventures: Minecraft Design or Drone Flight & Programming in a Simulator. Pizza and drinks are included! \ud83d\udcc5 Friday, December 11, 2026 \u23f0 5:30\u20138:00 PM \ud83d\udccd iCode Columbia \u2013 9200 Old Annapolis Rd, Suite B, Columbia, MD 21045 \ud83d\udcb2 $30 per student Best of all, 100% of the registration fee goes directly back to the THES PTA! Give yourself a night off while your kids have fun, learn, and support our school community. Scan the QR code on the event flyer to register."
-  },
-  {
     "day": "17",
     "month": "Dec",
     "date": "2026-12-17",
     "title": "Restaurant Night Out \u2014 BurgerFi",
     "when": "11:00 AM \u2013 9:00 PM \u00b7 BurgerFi, 6181 Old Dobbin Ln, Columbia, MD 21045, USA",
-    "featured": false,
+    "featured": true,
     "attachments": [
       {
         "title": "202612.PNGrnoburgyerfi",
@@ -114,5 +98,19 @@
     "when": "7:00 \u2013 8:00 PM \u00b7 Online",
     "featured": false,
     "description": "Join us throughout the school year! PTA meetings are a great way to stay informed, meet other families, and help make a difference in our Thunder Hill community. Everyone is welcome."
+  },
+  {
+    "day": "19",
+    "month": "Feb",
+    "date": "2027-02-19",
+    "title": "Winter Wonderland",
+    "when": "6:00 \u2013 7:30 PM",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "20270219-winter-wonderland.png",
+        "href": "https://drive.google.com/open?id=15xoZ-4PifZenU-K2Tb-Bij-217ZKxjWK"
+      }
+    ]
   }
 ]

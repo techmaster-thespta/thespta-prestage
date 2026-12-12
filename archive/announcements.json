@@ -139,5 +139,12 @@
     "expires": "2026-12-01",
     "weight": 4,
     "archived_on": "2026-12-02"
+  },
+  {
+    "text": "Parents' Night Out at iCode, Fri Dec 11: register now!",
+    "page_url": "event_parents_night_out",
+    "expires": "2026-12-11",
+    "weight": 3,
+    "archived_on": "2026-12-12"
   }
 ]

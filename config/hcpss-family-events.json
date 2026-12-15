@@ -1,34 +1,41 @@
 [
   {
-    "day": "14",
-    "month": "Dec",
-    "date": "2026-12-14",
-    "title": "THE HOWARD COUNTY COMMISSION ON DISABILITIES PUBLIC MEETING",
-    "when": "6:30 \u2013 8:30 PM",
-    "featured": true,
-    "description": "THE HOWARD COUNTY COMMISSION ON DISABILITIES PUBLIC MEETING Monday, December 14, 2026 6:30\u20138:30 p.m. East Columbia 50+ Center 6610 Cradlerock Way Columbia, MD Have a voice in shaping disability\u2026",
-    "description_full": "THE HOWARD COUNTY COMMISSION ON DISABILITIES PUBLIC MEETING Monday, December 14, 2026 6:30\u20138:30 p.m. East Columbia 50+ Center 6610 Cradlerock Way Columbia, MD Have a voice in shaping disability services in Howard County! The Howard County Commission on Disabilities is updating its 2019 study on the experiences and needs of people with disabilities. Attendees will hear presentations from county agencies about transportation, employment and housing, and have the ability to share feedback. Sign language interpreters will be provided. To request other accommodations, email ADA@howardcountymd.gov at least five business days in advance. Free"
-  },
-  {
-    "day": "14",
-    "month": "Dec",
-    "date": "2026-12-14",
-    "title": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED)",
-    "when": "7:30 \u2013 9:00 PM",
-    "featured": false,
-    "signup_href": "https://namihowardcounty.org/support-and-education/support-groups/",
-    "description": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second\u2026",
-    "description_full": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second Monday of each month from 7:30-9pm. NATIONAL ALLIANCE ON MENTAL ILLNESS (NAMI) Support groups for parents/caregivers of children and adolescents with behavioral health challenges. No diagnosis is necessary. Parent Support Group Transition Age Youth Support Group Family Support Group Register for any group at https: https://namihowardcounty.org/ (410) 772-9300 free"
-  },
-  {
     "day": "15",
     "month": "Dec",
     "date": "2026-12-15",
     "title": "SAFETY STARTS WITH YOU: HEALTH, HOME & EMERGENCY PREPAREDNESS",
     "when": "12:00 \u2013 1:00 PM",
-    "featured": false,
+    "featured": true,
     "signup_href": "https://coordinatingcenter-org.zoom.us/meeting/register/DI0g_dVqSEa94RbroHygmw#/registration",
     "description": "SAFETY STARTS WITH YOU: HEALTH, HOME &amp; EMERGENCY PREPAREDNESS Tuesday, December 15, 2026 12:00-1:00 p.m. Virtual Event Staying safe means more than knowing what to do in an emergency. It also\u2026",
     "description_full": "SAFETY STARTS WITH YOU: HEALTH, HOME &amp; EMERGENCY PREPAREDNESS Tuesday, December 15, 2026 12:00-1:00 p.m. Virtual Event Staying safe means more than knowing what to do in an emergency. It also means taking everyday steps to protect your health, make your home safer, and prepare for the unexpected. Let\u2019s make safety simple by looking at practical things you can do to help protect yourself and those around you, especially those with a developmental delay or disability. In this session, participants will learn: Personal health and safety Safety in and around your home Preparing for an emergency What to do when something goes wrong Creating your own safety plan Presented by: Joyce Falkenhan, DNP, RN, B-C, CNRN, RN Consultant Visit registration page. Sponsored by the Coordinating Center. Free"
+  },
+  {
+    "day": "15",
+    "month": "Dec",
+    "date": "2026-12-15",
+    "title": "REVIEW OF INDEPENDENT STUDY OF SPECIAL EDUCATION FUNDING IN MARYLAND",
+    "when": "3:00 \u2013 4:00 PM",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "Notes -  REVIEW OF INDEPENDENT STUDY OF SPECIAL EDUCATION FUNDING IN MARYLAND",
+        "href": "https://docs.google.com/document/d/1TYxfhSMl3EtAcSY0OdCjupK11j8PYkKXgwl4-QTxvcc/edit"
+      }
+    ],
+    "signup_href": "https://tinyurl.com/SpEdCostStudyWebinar2026",
+    "description": "REVIEW OF INDEPENDENT STUDY OF SPECIAL EDUCATION FUNDING IN MARYLAND Tuesday, December 15, 2026 3:00-4:00 p.m. Virtual Event Join MSDE for a public webinar reviewing the results of the Independent\u2026",
+    "description_full": "REVIEW OF INDEPENDENT STUDY OF SPECIAL EDUCATION FUNDING IN MARYLAND Tuesday, December 15, 2026 3:00-4:00 p.m. Virtual Event Join MSDE for a public webinar reviewing the results of the Independent Study of Special Education Funding in Maryland, presented by American Institutes for Research (AIR). Learn about the study's findings during this public presentation. Visit registration page. Sponsored by the Maryland State Department of Education. Free"
+  },
+  {
+    "day": "15",
+    "month": "Dec",
+    "date": "2026-12-15",
+    "title": "BIRTH-5 RESOURCE HOUR: ASL BASICS: FAMILY, COLORS & ANIMALS",
+    "when": "6:00 \u2013 7:00 PM",
+    "featured": false,
+    "signup_href": "https://secure.qgiv.com/for/downsyndromeassocmaryland/event/birth-fivesuppor",
+    "description": "BIRTH-5 RESOURCE HOUR: ASL BASICS: FAMILY, COLORS &amp; ANIMALS Tuesday, December 15, 2026 6:00 p.m. Virtual Event Join us for a fun, family-friendly introduction to ASL vocabulary for young children\u2026",
+    "description_full": "BIRTH-5 RESOURCE HOUR: ASL BASICS: FAMILY, COLORS &amp; ANIMALS Tuesday, December 15, 2026 6:00 p.m. Virtual Event Join us for a fun, family-friendly introduction to ASL vocabulary for young children and their caregivers. We\u2019ll learn and practice signs for family members, colors, and animals while exploring simple ways to incorporate signs into everyday routines, play, and communication. This session is designed for families of children ages birth\u20135 and is a great opportunity to learn together and build confidence using signs at home. Presented by Gwynn Gibbons, mom and itinerant teacher of the Deaf and Hard of Hearing with 30+ years of experience. Visit registration page. tandresourcehourcopy/?blm_aid=33530 Sponsored by the Down Syndrome Association of Maryland, this event is open to any family of a child with a developmental delay or disability. Free"
   }
 ]

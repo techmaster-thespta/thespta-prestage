@@ -1,27 +1,11 @@
 [
   {
-    "day": "17",
-    "month": "Dec",
-    "date": "2026-12-17",
-    "title": "Restaurant Night Out \u2014 BurgerFi",
-    "when": "11:00 AM \u2013 9:00 PM \u00b7 BurgerFi, 6181 Old Dobbin Ln, Columbia, MD 21045, USA",
-    "featured": true,
-    "attachments": [
-      {
-        "title": "202612.PNGrnoburgyerfi",
-        "href": "https://drive.google.com/file/d/1Vs8MMUGg3gSt3XFaG0f_ZXHgbfOakXOQ"
-      }
-    ],
-    "description": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at BurgerFi Columbia! Enjoy delicious burgers, fries, shakes, and more while supporting our school community. BurgerFi will\u2026",
-    "description_full": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at BurgerFi Columbia! Enjoy delicious burgers, fries, shakes, and more while supporting our school community. BurgerFi will donate 20% of qualifying sales directly back to the THES PTA to help fund student programs, school events, and staff appreciation initiatives. \ud83d\udcc5 Thursday, December 17, 2026 \u23f0 11:00 AM \u2013 9:00 PM \ud83d\udccd BurgerFi Columbia Dine-in, carry-out, and catering orders are all included in the fundraiser. IMPORTANT: Be sure to mention Thunder Hill Elementary School PTA when placing your order! Invite your friends, family, and neighbors to participate. Every order makes a difference! Thank you for supporting our Thunder Hill community!"
-  },
-  {
     "day": "21",
     "month": "Dec",
     "date": "2026-12-21",
     "title": "THES PTA Staff Appreciation \u2013 Holiday Dips, Treats & Festive Beverages",
     "when": "All Day",
-    "featured": false,
+    "featured": true,
     "attachments": [
       {
         "title": "202612-THES-Staff.PNG",
@@ -110,6 +94,20 @@
       {
         "title": "20270219-winter-wonderland.png",
         "href": "https://drive.google.com/open?id=15xoZ-4PifZenU-K2Tb-Bij-217ZKxjWK"
+      }
+    ]
+  },
+  {
+    "day": "25",
+    "month": "Feb",
+    "date": "2027-02-25",
+    "title": "Winter Wonderland Make-Up Date (Inclement Weather)",
+    "when": "6:00 \u2013 7:30 PM",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "20270225-winter-wonderland-makeup-date.png",
+        "href": "https://drive.google.com/open?id=1saHFtdxP1LC-ksk_fzmneB8wmT3sYIWq"
       }
     ]
   }

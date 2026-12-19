@@ -1,22 +1,11 @@
 [
   {
-    "day": "18",
-    "month": "Dec",
-    "date": "2026-12-18",
-    "title": "AUTISM: THE WAY I SEE IT WITH TEMPLE GRANDIN",
-    "when": "6:00 \u2013 9:00 PM",
-    "featured": true,
-    "signup_href": "https://www.fhautism.com/about-our-autism-conferences/autism-the-way-i-see-it-with-dr-temple-grandin-december-18-maryland/",
-    "description": "AUTISM: THE WAY I SEE IT WITH TEMPLE GRANDIN Friday, December 18, 2026 5:45-9:00 p.m. Merrick Lecture Hall Goucher College 1021 Dulaney Valley Road Towson, M D Dr. Temple Grandin has served as a role\u2026",
-    "description_full": "AUTISM: THE WAY I SEE IT WITH TEMPLE GRANDIN Friday, December 18, 2026 5:45-9:00 p.m. Merrick Lecture Hall Goucher College 1021 Dulaney Valley Road Towson, M D Dr. Temple Grandin has served as a role model to hundreds of thousands of families and persons with autism. In her unique conference presentations, Dr. Grandin eloquently and candidly describes the challenges she has faced and offers no-nonsense ideas on how others dealing with autism can meet these obstacles and improve the quality of their lives. Backed by her personal experience and evidence-based research, Dr. Grandin shares her valuable insights on a wide variety of topics, and offers useful dos and don\u2019ts . Visit registration page. Sponsored by Future Horizons. There is a fee for this event"
-  },
-  {
     "day": "06",
     "month": "Jan",
     "date": "2027-01-06",
     "title": "MONTHLY DROP-IN TRANSITION SESSIONS",
     "when": "9:00 \u2013 10:00 AM",
-    "featured": false,
+    "featured": true,
     "meet_href": "https://meet.google.com/trg-hxtf-kkq",
     "description": "MONTHLY DROP-IN TRANSITION SESSIONS Wednesday, January 6, 2027 9:00-10:00 a.m. Virtual Event Drop into the Google Meet on the first Wednesday of each month to ask your specific transition questions\u2026",
     "description_full": "MONTHLY DROP-IN TRANSITION SESSIONS Wednesday, January 6, 2027 9:00-10:00 a.m. Virtual Event Drop into the Google Meet on the first Wednesday of each month to ask your specific transition questions. Meghan Smallwood, Secondary and Transition Services Resource Teacher, will help you navigate the process of transitioning from high school to adult life for your student with a disability. For questions, please contact Meghan at meghan_smallwood@hcpss.org or (443) 355-7733. Visit January meeting link or dial: 8116 PIN: -580-(US) +1 904669 400 877# This event is sponsored by HCPSS and aligns with the questions about the school system offering training about special education issues and providing information on agencies that can assist in the transition from school on the MDSE parent survey that is sent to families of students with an IEP or IFSP annually. Free"
@@ -30,5 +19,16 @@
     "featured": false,
     "description": "BECOME AN IN OUR OWN VOICE PRESENTER Saturday, January 9, 2027 9:00 a.m.-5:00 p.m. Your story has the power to make a difference. NAMI (National Alliance on Mental Illness) Maryland invites\u2026",
     "description_full": "BECOME AN IN OUR OWN VOICE PRESENTER Saturday, January 9, 2027 9:00 a.m.-5:00 p.m. Your story has the power to make a difference. NAMI (National Alliance on Mental Illness) Maryland invites individuals interested in sharing their lived experiences with mental health to participate in In Our Own Voice (IOOV). In Our Own Voice provides a meaningful opportunity to share personal experiences, connect with others, challenge stigma, and help audiences better understand mental health through the power of storytelling.\ufeff Email programs@namimd.org or alandry@namimd.org to learn more and reserve your spot. Sponsored by NAMI Maryland. Free"
+  },
+  {
+    "day": "11",
+    "month": "Jan",
+    "date": "2027-01-11",
+    "title": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED)",
+    "when": "7:30 \u2013 9:00 PM",
+    "featured": false,
+    "signup_href": "https://namihowardcounty.org/support-and-education/support-groups/",
+    "description": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second\u2026",
+    "description_full": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second Monday of each month from 7:30-9pm. NATIONAL ALLIANCE ON MENTAL ILLNESS (NAMI) Support groups for parents/caregivers of children and adolescents with behavioral health challenges. No diagnosis is necessary. Parent Support Group Transition Age Youth Support Group Family Support Group Register for any group at https: https://namihowardcounty.org/ (410) 772-9300 free"
   }
 ]

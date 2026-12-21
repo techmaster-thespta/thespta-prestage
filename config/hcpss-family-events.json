@@ -1,11 +1,22 @@
 [
   {
+    "day": "05",
+    "month": "Jan",
+    "date": "2027-01-05",
+    "title": "PATHWAYS AFTER HIGH SCHOOL - HOWARD COUNTY SECAC",
+    "when": "6:30 \u2013 8:30 PM",
+    "featured": true,
+    "signup_href": "https://docs.google.com/forms/d/e/1FAIpQLSf4OGk-KdhxHqNbwRr1xbr0fzbPSA2_ujiltupnSlb68WQjHg/viewform",
+    "description": "PATHWAYS AFTER HIGH SCHOOL - HOWARD COUNTY SECAC Tuesday, January 5, 2027 6:30\u20138:30 p.m. Virtual Event What comes next after high school for your student with a disability? Understanding the\u2026",
+    "description_full": "PATHWAYS AFTER HIGH SCHOOL - HOWARD COUNTY SECAC Tuesday, January 5, 2027 6:30\u20138:30 p.m. Virtual Event What comes next after high school for your student with a disability? Understanding the available opportunities and resources can help families make informed decisions as they prepare for their child's future. We will explore two college and transition programs available right here in Maryland: -University of Maryland \u2013 TerpsEXCEED: Learn about a two-year inclusive college certificate program at UMD College Park for Maryland students with disabilities. -Howard Community College \u2013 Project Access: Learn more about their college transition program designed to help high school students with disabilities who receive a diploma prepare for and succeed in college, including a summer institute on the HCC campus. Whether your child is approaching graduation or you are beginning to explore future opportunities, this meeting is a great opportunity to learn, ask questions and connect with valuable resources. Visit registration page. Sponsored by SECAC. Free"
+  },
+  {
     "day": "06",
     "month": "Jan",
     "date": "2027-01-06",
     "title": "MONTHLY DROP-IN TRANSITION SESSIONS",
     "when": "9:00 \u2013 10:00 AM",
-    "featured": true,
+    "featured": false,
     "meet_href": "https://meet.google.com/trg-hxtf-kkq",
     "description": "MONTHLY DROP-IN TRANSITION SESSIONS Wednesday, January 6, 2027 9:00-10:00 a.m. Virtual Event Drop into the Google Meet on the first Wednesday of each month to ask your specific transition questions\u2026",
     "description_full": "MONTHLY DROP-IN TRANSITION SESSIONS Wednesday, January 6, 2027 9:00-10:00 a.m. Virtual Event Drop into the Google Meet on the first Wednesday of each month to ask your specific transition questions. Meghan Smallwood, Secondary and Transition Services Resource Teacher, will help you navigate the process of transitioning from high school to adult life for your student with a disability. For questions, please contact Meghan at meghan_smallwood@hcpss.org or (443) 355-7733. Visit January meeting link or dial: 8116 PIN: -580-(US) +1 904669 400 877# This event is sponsored by HCPSS and aligns with the questions about the school system offering training about special education issues and providing information on agencies that can assist in the transition from school on the MDSE parent survey that is sent to families of students with an IEP or IFSP annually. Free"
@@ -19,16 +30,5 @@
     "featured": false,
     "description": "BECOME AN IN OUR OWN VOICE PRESENTER Saturday, January 9, 2027 9:00 a.m.-5:00 p.m. Your story has the power to make a difference. NAMI (National Alliance on Mental Illness) Maryland invites\u2026",
     "description_full": "BECOME AN IN OUR OWN VOICE PRESENTER Saturday, January 9, 2027 9:00 a.m.-5:00 p.m. Your story has the power to make a difference. NAMI (National Alliance on Mental Illness) Maryland invites individuals interested in sharing their lived experiences with mental health to participate in In Our Own Voice (IOOV). In Our Own Voice provides a meaningful opportunity to share personal experiences, connect with others, challenge stigma, and help audiences better understand mental health through the power of storytelling.\ufeff Email programs@namimd.org or alandry@namimd.org to learn more and reserve your spot. Sponsored by NAMI Maryland. Free"
-  },
-  {
-    "day": "11",
-    "month": "Jan",
-    "date": "2027-01-11",
-    "title": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED)",
-    "when": "7:30 \u2013 9:00 PM",
-    "featured": false,
-    "signup_href": "https://namihowardcounty.org/support-and-education/support-groups/",
-    "description": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second\u2026",
-    "description_full": "PARENT SUPPORT GROUP FOR PARENTS AND CAREGIVERS OF SCHOOL-AGED KIDS WITH BEHAVIORAL HEALTH CONCERNS (NO DIAGNOSIS REQUIRED) Monday, March 9, 2020 7:30-9:00pm Virtual This group meets the second Monday of each month from 7:30-9pm. NATIONAL ALLIANCE ON MENTAL ILLNESS (NAMI) Support groups for parents/caregivers of children and adolescents with behavioral health challenges. No diagnosis is necessary. Parent Support Group Transition Age Youth Support Group Family Support Group Register for any group at https: https://namihowardcounty.org/ (410) 772-9300 free"
   }
 ]

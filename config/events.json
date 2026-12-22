@@ -1,33 +1,18 @@
 [
   {
-    "day": "21",
-    "month": "Dec",
-    "date": "2026-12-21",
-    "title": "THES PTA Staff Appreciation \u2013 Holiday Dips, Treats & Festive Beverages",
-    "when": "All Day",
-    "featured": true,
-    "attachments": [
-      {
-        "title": "202612-THES-Staff.PNG",
-        "href": "https://drive.google.com/file/d/1H_Jea5i6GDdNhqgMPibpoty6ZUXuelk9"
-      }
-    ],
-    "description": "Join the THES PTA in spreading holiday cheer and celebrating our 100 amazing teachers and staff members with a special holiday treat celebration on Monday, December 21, 2026! Help us show our\u2026",
-    "description_full": "Join the THES PTA in spreading holiday cheer and celebrating our 100 amazing teachers and staff members with a special holiday treat celebration on Monday, December 21, 2026! Help us show our appreciation for everything they do for our students throughout the year. We are seeking donations of: * Holiday dips * Festive beverages * Desserts and sweet treats * Other holiday goodies * Monetary contributions to purchase needed items Volunteers are also needed to assist with setup, restocking throughout the day, and cleanup. Please scan the QR codes on the event flyer to sign up, volunteer, or make a monetary donation. For questions, contact president.thespta@gmail.com. Thank you for helping us make this holiday season extra special for our Thunder Hill teachers and staff!"
-  },
-  {
     "day": "12",
     "month": "Jan",
     "date": "2027-01-12",
     "title": "Restaurant Night Out \u2014 Eataliano",
     "when": "10:00 AM \u2013 9:30 PM \u00b7 Eataliano",
-    "featured": false,
+    "featured": true,
     "attachments": [
       {
         "title": "2026-eataliano-rno.jpeg",
         "href": "https://drive.google.com/file/d/19dLv3JU60asIAfhMOA5U7CsHW8vw-E6r"
       }
-    ]
+    ],
+    "description": "Join us for Restaurant Night Out \u2014 Eataliano \u2014 see the full calendar for details."
   },
   {
     "day": "15",
@@ -110,5 +95,21 @@
         "href": "https://drive.google.com/open?id=1saHFtdxP1LC-ksk_fzmneB8wmT3sYIWq"
       }
     ]
+  },
+  {
+    "day": "09",
+    "month": "Mar",
+    "date": "2027-03-09",
+    "title": "THES PTA Restaurant Night Out \u2013 Wendy\u2019s Fundraiser",
+    "when": "6:30 AM \u2013 11:00 PM \u00b7 Wendy's, 9150 MD-108, Columbia, MD 21045, USA",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "202702WrndyRNO.PNG",
+        "href": "https://drive.google.com/file/d/1a3_oVHktMNft2amI1KmOkIY_NMGFJcyh"
+      }
+    ],
+    "description": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will\u2026",
+    "description_full": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will donate 20% of your meal\u2019s price directly back to the THES PTA! \ud83d\udcc5 Tuesday, February 9, 2027 \u23f0 6:30 AM \u2013 11:30 PM \ud83d\udccd Wendy\u2019s \u2013 9150 Route 108, Columbia, MD 21045 Dine-in, takeout, and drive-thru orders are all included. IMPORTANT: Be sure to mention Thunder Hill Elementary School PTA when placing your order to ensure your purchase counts toward the fundraiser. Invite your friends, family, and neighbors to participate and help support our school community. Thank you for supporting the THES PTA!"
   }
 ]

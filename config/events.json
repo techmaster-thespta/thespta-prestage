@@ -4,15 +4,33 @@
     "month": "Jan",
     "date": "2027-01-12",
     "title": "Restaurant Night Out \u2014 Eataliano",
-    "when": "10:00 AM \u2013 9:30 PM \u00b7 Eataliano",
+    "when": "10:00 AM \u2013 9:30 PM \u00b7 Eataliano Market & Deli, 5325 Phelps Luck Dr, Columbia, MD 21045",
     "featured": true,
     "attachments": [
       {
-        "title": "2026-eataliano-rno.jpeg",
-        "href": "https://drive.google.com/file/d/19dLv3JU60asIAfhMOA5U7CsHW8vw-E6r"
+        "title": "2027-eataliano.JPG",
+        "href": "https://drive.google.com/file/d/1wiuXOfVKSWybVK1bm4R7XN07xOeSr05K"
       }
     ],
-    "description": "Join us for Restaurant Night Out \u2014 Eataliano \u2014 see the full calendar for details."
+    "description": "Support Thunder Hill Elementary PTA at Eataliano Market & Deli on Tuesday, January 12, between 10 a.m. and 9:30 p.m. Mention THES PTA for phone or in-person orders, or add THES PTA in the notes for\u2026",
+    "description_full": "Support Thunder Hill Elementary PTA at Eataliano Market & Deli on Tuesday, January 12, between 10 a.m. and 9:30 p.m. Mention THES PTA for phone or in-person orders, or add THES PTA in the notes for online or delivery orders. Coupons cannot be used. 5325 Phelps Luck Dr, Columbia; 410-740-2009."
+  },
+  {
+    "day": "13",
+    "month": "Jan",
+    "date": "2027-01-13",
+    "title": "iCode Drone Coding (Winter Class) Begins",
+    "when": "4:00 \u2013 5:00 PM \u00b7 Thunder Hill Elementary School, 9357 Mellenbrook Rd, Columbia, MD 21045",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "2027-icode-drone.PNG",
+        "href": "https://drive.google.com/file/d/1Bhn3S8aAl_QMzJGlp8tq2r-dt_RfLgjj"
+      }
+    ],
+    "signup_href": "https://secure-portal.icodeschool.com/base/EmbeddedUrl/E7438D085D",
+    "description": "Learn, code & fly! iCode Columbia's after-school winter class at Thunder Hill: students explore drone maneuverability, balancing, and programming to fly controller-free in a digital simulator\u2026",
+    "description_full": "Learn, code & fly! iCode Columbia's after-school winter class at Thunder Hill: students explore drone maneuverability, balancing, and programming to fly controller-free in a digital simulator. Wednesdays, 4:00\u20135:00 PM, 6 classes: Jan 13, 20, 27 and Feb 10, 17, 24 (no class Feb 3). $159 per student. Register here: Questions: iCode Columbia, 410-454-9878 or columbia@icodeschool.com"
   },
   {
     "day": "15",
@@ -27,8 +45,9 @@
         "href": "https://drive.google.com/file/d/1QYNcF4GCfsEJ5_pcud3DeUKwAwDzwNd3"
       }
     ],
+    "signup_href": "https://docs.google.com/forms/d/e/1FAIpQLSejIefYYQnptRbn2Jb-5Y7HuUEqNdJiglBXQd01lsYcoFgc-A/viewform",
     "description": "\ud83d\udd2c\ud83d\ude80 SAVE THE DATE! \ud83d\ude80\ud83d\udd2c \u2728 THES PTA STEM NIGHT \u2728 Get ready for an exciting evening of Science, Technology, Engineering & Math! \ud83e\uddea\ud83e\udd16\u2699\ufe0f\ud83d\ude80 \ud83d\udcc5 Friday, January 15, 2027 \u23f0 6:30\u20138:30 PM \ud83d\udccd Thunder Hill Elementary\u2026",
-    "description_full": "\ud83d\udd2c\ud83d\ude80 SAVE THE DATE! \ud83d\ude80\ud83d\udd2c \u2728 THES PTA STEM NIGHT \u2728 Get ready for an exciting evening of Science, Technology, Engineering & Math! \ud83e\uddea\ud83e\udd16\u2699\ufe0f\ud83d\ude80 \ud83d\udcc5 Friday, January 15, 2027 \u23f0 6:30\u20138:30 PM \ud83d\udccd Thunder Hill Elementary School \ud83c\udf1f Featuring STEM Roots from Howard High School! \ud83c\udf1f Join us for hands-on activities, STEM challenges, creativity, exploration, and discovery! \ud83e\uddea\ud83d\udca1\ud83e\udd16 \u2744\ufe0f Inclement Weather Date: Friday, January 22, 2027 \ud83d\udc99 More details coming soon! Mark your calendars and get ready for a night of STEM fun! \ud83d\udd2c\ud83d\ude80"
+    "description_full": "\ud83d\udd2c\ud83d\ude80 SAVE THE DATE! \ud83d\ude80\ud83d\udd2c \u2728 THES PTA STEM NIGHT \u2728 Get ready for an exciting evening of Science, Technology, Engineering & Math! \ud83e\uddea\ud83e\udd16\u2699\ufe0f\ud83d\ude80 \ud83d\udcc5 Friday, January 15, 2027 \u23f0 6:30\u20138:30 PM \ud83d\udccd Thunder Hill Elementary School \ud83c\udf1f Featuring STEM Roots from Howard High School! \ud83c\udf1f Join us for hands-on activities, STEM challenges, creativity, exploration, and discovery! \ud83e\uddea\ud83d\udca1\ud83e\udd16 \u2744\ufe0f Inclement Weather Date: Friday, January 22, 2027 Families, please RSVP here: Mark your calendars and get ready for a night of STEM fun! \ud83d\udd2c\ud83d\ude80"
   },
   {
     "day": "26",
@@ -44,6 +63,22 @@
       }
     ],
     "description": "Disney's The Lion King JR \u2014 the culmination of Thunder Hill Elementary's after-school theatre program with the Columbia Center for Theatrical Arts (CCTA)."
+  },
+  {
+    "day": "09",
+    "month": "Feb",
+    "date": "2027-02-09",
+    "title": "THES PTA Restaurant Night Out \u2013 Wendy\u2019s Fundraiser",
+    "when": "6:30 AM \u2013 11:30 PM \u00b7 Wendy's, 9150 Route 108, Columbia, MD 21045",
+    "featured": false,
+    "attachments": [
+      {
+        "title": "202702WrndyRNO.PNG",
+        "href": "https://drive.google.com/file/d/1a3_oVHktMNft2amI1KmOkIY_NMGFJcyh"
+      }
+    ],
+    "description": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will\u2026",
+    "description_full": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will donate 20% of your meal\u2019s price directly back to the THES PTA! \ud83d\udcc5 Tuesday, February 9, 2027 \u23f0 6:30 AM \u2013 11:30 PM \ud83d\udccd Wendy\u2019s \u2013 9150 Route 108, Columbia, MD 21045 Dine-in, takeout, and drive-thru orders are all included. IMPORTANT: Be sure to mention Thunder Hill Elementary School PTA when placing your order to ensure your purchase counts toward the fundraiser. Invite your friends, family, and neighbors to participate and help support our school community. Thank you for supporting the THES PTA!"
   },
   {
     "day": "12",
@@ -81,35 +116,5 @@
         "href": "https://drive.google.com/open?id=15xoZ-4PifZenU-K2Tb-Bij-217ZKxjWK"
       }
     ]
-  },
-  {
-    "day": "25",
-    "month": "Feb",
-    "date": "2027-02-25",
-    "title": "Winter Wonderland Make-Up Date (Inclement Weather)",
-    "when": "6:00 \u2013 7:30 PM",
-    "featured": false,
-    "attachments": [
-      {
-        "title": "20270225-winter-wonderland-makeup-date.png",
-        "href": "https://drive.google.com/open?id=1saHFtdxP1LC-ksk_fzmneB8wmT3sYIWq"
-      }
-    ]
-  },
-  {
-    "day": "09",
-    "month": "Mar",
-    "date": "2027-03-09",
-    "title": "THES PTA Restaurant Night Out \u2013 Wendy\u2019s Fundraiser",
-    "when": "6:30 AM \u2013 11:00 PM \u00b7 Wendy's, 9150 MD-108, Columbia, MD 21045, USA",
-    "featured": false,
-    "attachments": [
-      {
-        "title": "202702WrndyRNO.PNG",
-        "href": "https://drive.google.com/file/d/1a3_oVHktMNft2amI1KmOkIY_NMGFJcyh"
-      }
-    ],
-    "description": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will\u2026",
-    "description_full": "Take a break from cooking and join the THES PTA for a Restaurant Night Out at Wendy\u2019s! Stop by for breakfast, lunch, dinner, or a delicious Frosty and support our school community. Wendy\u2019s will donate 20% of your meal\u2019s price directly back to the THES PTA! \ud83d\udcc5 Tuesday, February 9, 2027 \u23f0 6:30 AM \u2013 11:30 PM \ud83d\udccd Wendy\u2019s \u2013 9150 Route 108, Columbia, MD 21045 Dine-in, takeout, and drive-thru orders are all included. IMPORTANT: Be sure to mention Thunder Hill Elementary School PTA when placing your order to ensure your purchase counts toward the fundraiser. Invite your friends, family, and neighbors to participate and help support our school community. Thank you for supporting the THES PTA!"
   }
 ]

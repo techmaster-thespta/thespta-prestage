@@ -1,5 +1,17 @@
 [
   {
+    "text": "Restaurant Night Out at Eataliano: Tue, Jan 12",
+    "page_url": "events",
+    "expires": "2027-01-13",
+    "weight": 4
+  },
+  {
+    "text": "STEM Night is Fri, Jan 15, 6:30–8:30 PM. Please RSVP!",
+    "href": "https://docs.google.com/forms/d/e/1FAIpQLSejIefYYQnptRbn2Jb-5Y7HuUEqNdJiglBXQd01lsYcoFgc-A/viewform",
+    "expires": "2027-01-16",
+    "weight": 4
+  },
+  {
     "text": "Winter break camps at iCode Columbia, Dec 28–31",
     "href": "https://icodeschool.com/columbia-md/camps/",
     "expires": "2026-12-31"
